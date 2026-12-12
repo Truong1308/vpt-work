@@ -9,7 +9,8 @@
     "setup-env": "node scripts/setup-env.mjs",
     "dev": "next dev",
     "build": "next build",
-    "start": "next start -H 127.0.0.1 -p 3000"
+    "start": "next start -H 127.0.0.1 -p 3000",
+    "start:server": "next start -H 0.0.0.0"
   },
   "dependencies": {
     "exceljs": "^4.4.0",

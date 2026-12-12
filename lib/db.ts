@@ -131,7 +131,7 @@ CREATE TABLE IF NOT EXISTS audit_logs (
 
 export function db(): DatabaseSync {
   if (!g.__fbdb) {
-    const dir = path.join(process.cwd(), 'data');
+    const dir = process.env.DATA_DIR || path.join(process.cwd(), 'data');
     fs.mkdirSync(dir, { recursive: true });
     const d = new DatabaseSync(path.join(dir, 'app.db'));
     d.exec(SCHEMA);
