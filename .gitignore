@@ -1,0 +1,28 @@
+# dependencies & build
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# local data
+data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+.claude
